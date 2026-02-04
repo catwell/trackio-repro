@@ -1,0 +1,9 @@
+[project]
+name = "trackio-repro"
+version = "0.1.0"
+description = "repro https://github.com/gradio-app/trackio/pull/420"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "trackio>=0.15.0",
+]
